@@ -4,6 +4,7 @@ Welcome to the Project-Plutus-Gold wiki! A CSSE4011 Project on Indoor Room Occup
 
 ### Sean Geles (44791759)
 **Project manager**
+Responsible for team management and liaising on each section to ensure support is given when required. Most of the support will be offered towards the software development aspect as Jimmy and Leo are working together on the hardware/firmware. For the final project submission, the poster will also be designed by Sean as he will have an understanding of each section to summarise the details for presentation.
 
 ### Leo Ly (44339124)
 **Hardware/Firmware developer**
