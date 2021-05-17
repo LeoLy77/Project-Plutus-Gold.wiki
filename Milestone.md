@@ -15,6 +15,7 @@ Interfacing the argon (or thingy) to the AWR1843 BOOST evaluation board to recei
 
 ### Lachlan Drury (44781910)
 **Software Developer**
+Lachlan is responsible for the collection and visualisation of the radar data. This includes parsing data received from the base node, posting the data to the implemented database and querying the database for data processing and visualisation.
 
 # 2.0 Project Overview
 ## 2.1 Scenario Description
