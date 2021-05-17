@@ -32,14 +32,14 @@ Reliable transfer of data between systems. Measured by data throughput and minim
 
 3. **Machine Learning**
 
-Data collected from the radar can be processed to provide more informative results. Measured by ability to...
+Data collected from the radar can be processed to provide more informative results. The machine learning process should implement data fusion in the form of Kalman filtering and should be able to accurately provide an estimate location.
 
 4. **Data Visualisation**
 
 Ability to easily visualise the data collected from the radar. Measured by ability to observe changes in the data overtime and be able to make 
 tangible interpretations of the data presented
 
-5. ** Hardware & Software Integration **
+5. **Hardware & Software Integration**
 
 Can use the sensors in correlation with the software to send data to the dashboard and correctly informs the user of the room occupancy.
 
