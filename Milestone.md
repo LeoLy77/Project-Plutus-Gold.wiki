@@ -148,9 +148,9 @@ calibData 0 0 0
 sensorStart
 
 
-![Range Profile (Demo Visualizer)]("https://github.com/LeoLy77/Project-Plutus-Gold/blob/main/images/Range Profile.PNG"?raw=true)
+![Range Profile (Demo Visualizer)](https://github.com/LeoLy77/Project-Plutus-Gold/blob/main/images/Range_Profile.PNG?raw=true)
 
-![Scatter Plot (Demo Visualizer)](https://github.com/LeoLy77/Project-Plutus-Gold/blob/main/images/X-Y Scatter Plot.PNG?raw=true)
+![Scatter Plot (Demo Visualizer)](https://github.com/LeoLy77/Project-Plutus-Gold/blob/main/images/X-Y_Scatter_Plot.PNG?raw=true)
 
 
 
