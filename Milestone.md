@@ -41,6 +41,7 @@ tangible interpretations of the data presented
 
 ## 2.3 System Overview
 ![Block Diagram](https://github.com/LeoLy77/Project-Plutus-Gold/blob/main/images/system_block_diagram.png?raw=true)
+
 ## 2.4 Sensor Integration
 ## 2.5 Wireless Network Communication
 ## 2.6 Algorithm Schemes
@@ -70,8 +71,8 @@ At the current stage, the Bluetooth connection, between the AHU –nRF Dongle an
 
 The initial handshake and the connection establishment process between the two can be observed in the screenshot. The Argon starts its advertisement with the unique UUID to which the Dongle identifies after having scanned multiple Bluetooth devices in its surrounding. 12-byte dummy data sent from the Argon is observed to be successfully received by the Dongle. The Argon is expected to receive data via SPI from the AWR1843 and pipe it to the nRFDongle via Bluetooth. In turn, the data will be propagated to the online dashboard to be extracted and used later.
 
-![Bluetooth Progress](/images/progress_bluetooth.png)
-FIGURE 3: BLUETOOTH CONNECTION ESTABLISHED BETWEEN PARTICLE ARGON (LEFT) AND NRF DONGLE (RIGHT). 12-BYTE TEST DATA SENT AND RECEIVED.
+![Bluetooth Progress]((https://github.com/LeoLy77/Project-Plutus-Gold/blob/main/images/bluetooth_progress.png?raw=true)
+BLUETOOTH CONNECTION ESTABLISHED BETWEEN PARTICLE ARGON (LEFT) AND NRF DONGLE (RIGHT). 12-BYTE TEST DATA SENT AND RECEIVED.
 
 
 
