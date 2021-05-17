@@ -40,6 +40,7 @@ tangible interpretations of the data presented
 5. 
 
 ## 2.3 System Overview
+![Block Diagram](https://github.com/LeoLy77/Project-Plutus-Gold/blob/main/images/system_block_diagram.png?raw=true)
 ## 2.4 Sensor Integration
 ## 2.5 Wireless Network Communication
 ## 2.6 Algorithm Schemes
