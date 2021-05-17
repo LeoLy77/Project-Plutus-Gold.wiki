@@ -69,7 +69,7 @@ At the current stage, the Bluetooth connection, between the AHU –nRF Dongle an
 
 The initial handshake and the connection establishment process between the two can be observed in the screenshot. The Argon starts its advertisement with the unique UUID to which the Dongle identifies after having scanned multiple Bluetooth devices in its surrounding. 12-byte dummy data sent from the Argon is observed to be successfully received by the Dongle. The Argon is expected to receive data via SPI from the AWR1843 and pipe it to the nRFDongle via Bluetooth. In turn, the data will be propagated to the online dashboard to be extracted and used later.
 
-![Bluetooth Progress](images/progress_bluetooth.png)
+![Bluetooth Progress](/images/progress_bluetooth.png)
 FIGURE 3: BLUETOOTH CONNECTION ESTABLISHED BETWEEN PARTICLE ARGON (LEFT) AND NRF DONGLE (RIGHT). 12-BYTE TEST DATA SENT AND RECEIVED.
 
 
