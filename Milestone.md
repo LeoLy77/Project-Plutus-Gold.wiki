@@ -18,7 +18,23 @@ Interfacing the argon (or thingy) to the AWR1843 BOOST evaluation board to recei
 
 # 2.0 Project Overview
 ## 2.1 Scenario Description
+
 ## 2.2 Key Performance Indicators
+1. **Radar Sensor**
+
+Data retrieved from the sensor is accurate and can be interfaced reliably given the sampling rate required.
+2. **Communications System**
+
+Reliable transfer of data between systems. Measured by data throughput and minimisation of data loss
+3. **Machine Learning**
+
+Data collected from the radar can be processed to provide more informative results. Measured by ability to...
+4. **Data Visualisation**
+
+Ability to easily visualise the data collected from the radar. Measured by ability to observe changes in the data overtime and be able to make 
+tangible interpretations of the data presented
+5. 
+
 ## 2.3 System Overview
 ## 2.4 Sensor Integration
 ## 2.5 Wireless Network Communication
