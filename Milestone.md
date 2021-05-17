@@ -58,6 +58,10 @@ Parse data from Base Node and post to influxDB database using REST API.
 ### 2.4.5 InfluxDB/Grafana (Web Dashboard)
 Time-series Database for data collection and dashboard for graphically displaying data.
 
+The project's workflow begins with the AWR1843, the mmwave radar sensor. The radar module will act similarly to the SCU (discovery_iot1) from previous pracs. The radar module will be responsible for acquiring multiple tracked point's positional (x, y dimensions in meters) as well as its velocity information. This information will be packed into relevant structs and sent via a packet system via an SPI interface to the argon board.
+
+The argon board will then be responsible for the wireless transmission of this information to the base node (computer). 
+
 ## 2.5 Wireless Network Communication
 
 ## 2.6 Algorithm Schemes
