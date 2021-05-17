@@ -43,9 +43,23 @@ tangible interpretations of the data presented
 ## 2.3 System Overview
 ![Block Diagram](https://github.com/LeoLy77/Project-Plutus-Gold/blob/main/images/system_block_diagram.png?raw=true)
 
-## 2.4 Sensor Integration
+## 2.4 System Integration
+### 2.4.1 AWR1843 Boost (SCU)
+Sensor Control Unit responsible for interfacing with mmW Radar
+### 2.4.2 Particle Argon (AHU)
+Application Host Unit, retrieve Radar Data via SPI Protocol and relay via bluetooth connection
+### 2.4.3 NRF52840 Dongle (Base Node)
+Retrieve data from Bluetooth connection with AHU, send to PC via USART with JSON packet structure.
+### 2.4.4 PC (Data Processor)
+Parse data from Base Node and post to influxDB database using REST API. 
+### 2.4.5 InfluxDB/Grafana (Web Dashboard)
+Time-series Database for data collection and dashboard for graphically displaying data.
+
 ## 2.5 Wireless Network Communication
+
 ## 2.6 Algorithm Schemes
+
+Machine Learning....
 
 # 3.0 Equipment
 
