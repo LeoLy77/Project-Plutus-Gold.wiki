@@ -65,6 +65,13 @@ tangible interpretations of the data presented
 # 4.0 Progress
 
 ## 4.1 Bluetooth
+At the current stage, the Bluetooth connection, between the AHU –nRF Dongle and the SCU – Particle Argon, has been successfully implemented thanks to the Zephyr Bluetooth library. The result can be seen in Figure 3 where two serial windows show the Argon and the Dongle respectively.
+
+The initial handshake and the connection establishment process between the two can be observed in the screenshot. The Argon starts its advertisement with the unique UUID to which the Dongle identifies after having scanned multiple Bluetooth devices in its surrounding. 12-byte dummy data sent from the Argon is observed to be successfully received by the Dongle. The Argon is expected to receive data via SPI from the AWR1843 and pipe it to the nRFDongle via Bluetooth. In turn, the data will be propagated to the online dashboard to be extracted and used later.
+
+
+FIGURE 3: BLUETOOTH CONNECTION ESTABLISHED BETWEEN PARTICLE ARGON (LEFT) AND NRF DONGLE (RIGHT). 12-BYTE TEST DATA SENT AND RECEIVED.
+
 
 
 
