@@ -90,7 +90,7 @@ The argon board will then be responsible for the wireless transmission of this i
 
 ## 2.5 Algorithm Schemes
 
-Machine Learning....
+The raw data coming from the Radar AWR1843 is preprocessed on the hardware to output comprehensive information such as Catesian positional information, velocity, number of object in the frame etc. The data as retrieved by the two receivers on the board will be used along with the processed data as the labels for ML purposes. At this stage of planning, supervised machine learning will be used to determine the four components of motion analysis: Object Detection, Object Localisation, Object Segmentation and Tracking. k-nearest neighbors algorithm (KNN) and support vector machine (SVM) are the key player algorithms. As detection is done on-board, these two algorithms will be trained to predict the number of occupancies, as well as localisation. The ML outputs will be fused by Kalman filter. The resulted data will be presented in terms of an array that contains individual Cartesian position, and object ID.
 
 # 3.0 Equipment
 
