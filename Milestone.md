@@ -25,7 +25,7 @@ Interfacing the argon (or thingy) to the AWR1843 BOOST evaluation board to recei
 
 ### Lachlan Drury (44781910)
 
-![Lachlan Drury](https://github.com/LeoLy77/Project-Plutus-Gold/blob/main/images/lachlan_portrait.png?raw=true)
+![Lachlan Drury](https://github.com/LeoLy77/Project-Plutus-Gold/blob/main/images/lachlan_portrait.jpg?raw=true)
 
 **Software Developer**
 Lachlan is responsible for the collection and visualisation of the radar data. This includes parsing data received from the base node, posting the data to the implemented database and querying the database for data processing and visualisation.
