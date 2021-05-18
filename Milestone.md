@@ -7,6 +7,7 @@ Welcome to the Project-Plutus-Gold wiki! A CSSE4011 Project on Indoor Room Occup
 Responsible for team management and liaising on each section to ensure support is given when required. Most of the support will be offered towards the software development aspect as Jimmy and Leo are working together on the hardware/firmware. For the final project submission, the poster will also be designed by Sean as he will have an understanding of each section to summarise the details for presentation.
 
 ### Leo Ly (44339124)
+![Leo Ly](https://github.com/LeoLy77/Project-Plutus-Gold/blob/main/images/leo.jpg?raw=true)
 **Hardware/Firmware developer**
 Leo is in charge of developing the connection on both sending and receiving ends, namely the Bluetooth network between the SCU and the HCU, as well as the data propagation from the HCU to the online dashboard. He will also be working on the Particle Argon and the nrf Dongle to integrate them with the application of machine learning and data fusion upon detection on the host device.
 
