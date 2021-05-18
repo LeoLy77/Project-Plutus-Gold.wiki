@@ -35,7 +35,7 @@ The project involves detecting the indoor occupancy of a room using millimetre-w
 ## 2.2 Key Performance Indicators
 1. **Radar Sensor**
 
-Data retrieved from the sensor is accurate and can be interfaced reliably given the sampling rate required. Radar sensor should be able to identify at least 3 objects (occupants) in a range of 20x20m and track them.
+Data retrieved from the sensor is accurate and can be interfaced reliably given the sampling rate required. Radar sensor should be able to identify at least 3 objects (occupants) in a range of 20x20m and track them with a range resolution of 10cm and velocity resolution of 1m/s
 
 2. **Communications System**
 
@@ -48,7 +48,7 @@ Data collected from the radar can be processed to provide more informative resul
 4. **Data Visualisation**
 
 Ability to easily visualise the data collected from the radar. Measured by ability to observe changes in the data overtime and be able to make 
-tangible interpretations of the data presented. We should be able to update and show on the visualiser with a refresh time below 5 seconds.
+tangible interpretations of the data presented. We should be able to update and show on the visualiser with a refresh time below 5 seconds. 
 
 5. **Hardware & Software Integration**
 
