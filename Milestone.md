@@ -3,7 +3,7 @@ Welcome to the Project-Plutus-Gold wiki! A CSSE4011 Project on Indoor Room Occup
 # 1.0 Team Members
 
 ### Sean Geles (44791759)
-<img src="https://github.com/LeoLy77/Project-Plutus-Gold/blob/main/images/sean_portrait.jpeg" alt="drawing" width="300"/>
+<a href="url"><img src="https://github.com/LeoLy77/Project-Plutus-Gold/blob/main/images/sean_portrait.jpeg" align="left" height="48" width="48" ></a>
 
 
 **Project manager**
