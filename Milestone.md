@@ -85,9 +85,7 @@ The project's workflow begins with the AWR1843, the mmwave radar sensor. The rad
 
 The argon board will then be responsible for the wireless transmission of this information to the base node (computer). 
 
-## 2.5 Wireless Network Communication
-
-## 2.6 Algorithm Schemes
+## 2.5 Algorithm Schemes
 
 Machine Learning....
 
