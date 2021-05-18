@@ -35,24 +35,24 @@ The project involves detecting the indoor occupancy of a room using millimetre-w
 ## 2.2 Key Performance Indicators
 1. **Radar Sensor**
 
-Data retrieved from the sensor is accurate and can be interfaced reliably given the sampling rate required.
+Data retrieved from the sensor is accurate and can be interfaced reliably given the sampling rate required. Radar sensor should be able to identify at least 3 objects (occupants) in a range of 20x20m and track them.
 
 2. **Communications System**
 
-Reliable transfer of data between systems. Measured by data throughput and minimisation of data loss
+Reliable transfer of data between systems. Measured by data throughput and minimisation of data loss. Transmitting data through SPI and overall transmission rate should be about +/- 5 seconds. We would also want to achieve a data loss rate of less than 10% from bluetooth to SPI to dashboard.
 
 3. **Machine Learning**
 
-Data collected from the radar can be processed to provide more informative results. The machine learning process should implement data fusion in the form of Kalman filtering and should be able to accurately provide an estimate location.
+Data collected from the radar can be processed to provide more informative results. The machine learning process should implement data fusion in the form of Kalman filtering and should be able to accurately provide an estimate location. Machine learning algorithm should be able to track a moving target.
 
 4. **Data Visualisation**
 
 Ability to easily visualise the data collected from the radar. Measured by ability to observe changes in the data overtime and be able to make 
-tangible interpretations of the data presented
+tangible interpretations of the data presented. We should be able to update and show on the visualiser with a refresh time below 5 seconds.
 
 5. **Hardware & Software Integration**
 
-Can use the sensors in correlation with the software to send data to the dashboard and correctly informs the user of the room occupancy.
+Can use the sensors in correlation with the software to send data to the dashboard and correctly informs the user of the room occupancy. We would like to see at least 3 occupants being tracked within the room and uploaded to the display to show that the project is functioning.
 
 ## 2.3 System Overview
 ![Block Diagram](https://github.com/LeoLy77/Project-Plutus-Gold/blob/main/images/block_diagram.png)
