@@ -30,6 +30,8 @@ Lachlan is responsible for the collection and visualisation of the radar data. T
 # 2.0 Project Overview
 ## 2.1 Scenario Description
 
+The project involves detecting the indoor occupancy of a room using millimetre-wave radar tracking. This involves using an embedded system to provide a data display of the occupants of the room and the total number of people within the room. This information will be detected by relaying information via bluetooth to an online dashboard. A scenario where this technology may come in useful is when surveying an area for Covid-19 restrictions. For example, some indoor spaces are limited to a maximum number of occupants and they must maintain social distancing standards. This project would allow the total number of people in the room to be recorded at all times to inform the venue owner of when it is safe to allow the next patrons into the area. The success of this project can be measured by 5 key performance indicators that represent the completion and accuracy of specific tasks.
+
 ## 2.2 Key Performance Indicators
 1. **Radar Sensor**
 
