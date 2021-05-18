@@ -42,16 +42,16 @@ Data retrieved from the sensor is accurate and can be interfaced reliably given 
 
 2. **Communications System**
 
-Reliable transfer of data between systems. Measured by data throughput and minimisation of data loss. Transmitting data through SPI and overall transmission rate should be about +/- 5 seconds. We would also want to achieve a data loss rate of less than 10% from bluetooth to SPI to dashboard.
+Reliable transfer of data between systems. Measured by data throughput and minimisation of data loss. Transmitting data is achieved through SPI, Bluetooth and Online upload. Overall transmission rate should be at maximum 5 seconds of delay. We would also want to achieve a data loss rate of less than 10%.
 
 3. **Machine Learning**
 
-Data collected from the radar can be processed to provide more informative results. The machine learning process should implement data fusion in the form of Kalman filtering and should be able to accurately provide an estimate location. Machine learning algorithm should be able to track a moving target.
+Data collected from the radar can be processed to provide more informative results. The machine learning process should implement data fusion in the form of Kalman filtering and should be able to accurately provide an estimate location. Machine learning algorithm should be able to track as many moving targets as the Radar is able to pick up.
 
 4. **Data Visualisation**
 
 Ability to easily visualise the data collected from the radar. Measured by ability to observe changes in the data overtime and be able to make 
-tangible interpretations of the data presented. We should be able to update and show on the visualiser with a refresh time below 5 seconds. 
+tangible interpretations of the data presented. The Data visualiser is independent from the hardware as it retrieves and processes information from the online dashboard. We should be able to update and show on the visualiser with a refresh time below 5 seconds. 
 
 5. **Hardware & Software Integration**
 
