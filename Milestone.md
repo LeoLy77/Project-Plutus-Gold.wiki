@@ -57,11 +57,16 @@ Can use the sensors in correlation with the software to send data to the dashboa
 ## 2.3 System Overview
 ![Block Diagram](https://github.com/LeoLy77/Project-Plutus-Gold/blob/main/images/block_diagram.png)
 FIGURE 1: PROJECT OVERVIEW BLOCK DIAGRAM
+
 ![Bluetooth diagram](https://github.com/LeoLy77/Project-Plutus-Gold/blob/main/images/bluetooth_diagram.png)
 FIGURE 2: BLUETOOTH CONNECTION ESTABLISHMENT
+
 ![Radar Software Diagram](https://github.com/LeoLy77/Project-Plutus-Gold/blob/main/images/1843_Flow_Chart.PNG)
+
 FIGURE 3: AWR1843 Software Flow Diagram
-![Argon Software Diagram](https://github.com/LeoLy77/Project-Plutus-Gold/blob/main/images/Argon_Flow_Chart.PNG.PNG)
+
+![Argon Software Diagram](https://github.com/LeoLy77/Project-Plutus-Gold/blob/main/images/Argon_Flow_Chart.PNG)
+
 FIGURE 4: Argon Software Flow Diagram
 
 ## 2.4 System Integration
