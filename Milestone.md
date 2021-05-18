@@ -54,6 +54,7 @@ Can use the sensors in correlation with the software to send data to the dashboa
 
 ## 2.3 System Overview
 ![Block Diagram](https://github.com/LeoLy77/Project-Plutus-Gold/blob/main/images/system_block_diagram.png?raw=true)
+![Bluetooth diagram](https://github.com/LeoLy77/Project-Plutus-Gold/blob/main/images/bluetooth_diagram.png)
 
 ## 2.4 System Integration
 ### 2.4.1 AWR1843 Boost (SCU)
