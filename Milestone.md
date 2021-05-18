@@ -53,9 +53,10 @@ tangible interpretations of the data presented
 Can use the sensors in correlation with the software to send data to the dashboard and correctly informs the user of the room occupancy.
 
 ## 2.3 System Overview
-![Block Diagram](https://github.com/LeoLy77/Project-Plutus-Gold/blob/main/images/system_block_diagram.png?raw=true)
+![Block Diagram](https://github.com/LeoLy77/Project-Plutus-Gold/blob/main/images/block_diagram.png)
+FIGURE 1: PROJECT OVERVIEW BLOCK DIAGRAM
 ![Bluetooth diagram](https://github.com/LeoLy77/Project-Plutus-Gold/blob/main/images/bluetooth_diagram.png)
-
+FIGURE 2: BLUETOOTH CONNECTION ESTABLISHMENT
 ## 2.4 System Integration
 ### 2.4.1 AWR1843 Boost (SCU)
 Sensor Control Unit responsible for interfacing with mmW Radar
