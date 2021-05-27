@@ -8,3 +8,15 @@ When attempting to transmit the data using the Zephyr JSON library, the program 
 
 ### Machine Learning
 For the data processing component of the sensor, the mmW development kit handles a lot of the processing duties. The on-board ADC does most of the filtering for us to help achieve good data samples. Since the output consists of the coordinate of the point that it detects, most of the signal processing is handled by default using the actual board. For the machine learning aspect of our approach, we decided to use a form of clustering to help analyse the reading from the sensor. The clustering works by taking a series of points and identifying if they belong to a single object. It helps create a relationship for points within a range of 10-25cm and identifies them as one object. This method was developed using the Sci-KitLearn library. The clustering algorithm is particularly useful as the mmW can detect objects with an approximate 10cm error which means that most objects will be correctly categorised into appropriate clusters. This is beneficial in allowing us to distinguish static objects from moving objects, which enables us to determine the room occupancy.
+
+
+### Reconfigurability
+The following steps were taken to ensure that the project could be deployed in the field by non-project members:
+* Well maintained GitHub repository with up to date file structure and helpful commit messages
+* Detailed Wiki outlining the purposes and aims of the project as well as the system overview
+* Appropriately commented code to ensure readability by non-familiar users
+* Organised file structure including the use of re-usable libraries for repeated code (e.g. JSON)
+* One main script to be run once all the appropriate hardware has been flashed
+
+
+### Completeness of KPIs
