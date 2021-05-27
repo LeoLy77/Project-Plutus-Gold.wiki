@@ -20,3 +20,28 @@ The following steps were taken to ensure that the project could be deployed in t
 
 
 ### Completeness of KPIs
+Radar Sensor
+* Can more realistically achieve a range of 10x10m
+* 20x20m possible using larger areas
+* Resolution is accurate to within 10cm
+* Has a velocity resolution of 1m/s
+
+Communication Systems
+* Transmits at 2 frames per second
+* Has a delay of no greater than 1 second
+* Data loss is negligible hence  is < 10%
+
+Machine Learning
+* Can accurately determine a group of points as a single object
+* Filters out static objects
+* Objects must be moving at least 0.1m/s to be detected as a cluster
+
+Data Visualisation
+* Data updates within 1 second and accurately tracks position in real time
+* Can accurately update multiple objects in real time
+
+Firmware Integration
+* Can track at least 3 occupants, and can even track more than the desired occupancy 
+* Works extremely well at closer ranges e.g. < 7m
+* Updates data to the online dashboard
+
